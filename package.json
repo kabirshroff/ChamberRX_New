@@ -1,0 +1,23 @@
+{
+  "name": "chamberrx",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "NODE_ENV=production node server.cjs",
+    "build": "node -e \"import('fs').then(fs => { if (!fs.existsSync('dist/index.html') || !fs.existsSync('server.cjs')) process.exit(1); console.log('ChamberRx bundle verified.'); })\"",
+    "start": "NODE_ENV=production node server.cjs",
+    "lint": "node --check server.cjs"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "googleapis": "^191.0.0",
+    "node-cron": "^4.6.0",
+    "nodemailer": "^10.6.6",
+    "vite": "^8.3.0",
+    "xml2js": "^0.6.2"
+  }
+}

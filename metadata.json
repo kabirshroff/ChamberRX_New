@@ -1,0 +1,6 @@
+{
+  "name": "ChamberRx",
+  "description": "A comprehensive healthcare management platform for doctors to manage appointments, clinic TV states, and patient profiles with AI-powered features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
